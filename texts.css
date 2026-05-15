@@ -1,0 +1,53 @@
+<style>
+p{
+  margin-top:0;
+  margin-bottom:0;
+}
+.video-title{
+  font-family:arial;
+  font-weight:bold;
+  font-size:16px;
+  width:280px;
+  line-height:23px;
+  margin-bottom:8px;
+}
+.video-stats{
+  font-family:arial;
+  color:rgb(96,96,96);
+  font-size:14px;
+  margin-bottom:16px;
+}
+.video-author{
+  font-family:arial;
+  color:rgb(96,96,96);
+  font-size:14px;
+  margin-bottom:12px;
+}
+.video-description{
+  font-family:arial;
+  color:rgb(96,96,96);
+  width:280px;
+  font-size:14px;
+  margin-bottom:56px;
+}
+.apple-shop{
+  font-family:arial;
+  background-color:rgb(227, 65, 64);
+  color:white;
+  font-size:14px; 
+  padding-top:15px;
+  padding-bottom:15px;
+  text-align:center;
+  margin-bottom:50px;
+}
+.shop-link{
+  color:white;
+}
+.breaking-bad{
+  font-family:monospace;
+  color:rgb(96,96,96);
+  width:280px;
+  font-size:14px;
+  line-height:20px;
+}
+</style>
